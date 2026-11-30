@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import './form.css';
-import { errorIcon, indica, innova, nissan, successIcon, tavera, tempo, xylo } from '../../assets/images/Image';
+import { errorIcon, indica, innova, nissan, successIcon, tavera, tempo, xylo, wagnor, swift, etios, ertiga } from '../../assets/images/Image';
 import { useFormik } from 'formik';
 import axios from 'axios';
 import {Modal,Button } from 'react-bootstrap'
@@ -68,7 +68,11 @@ function Form() {
     "indica" : indica,
     "xylo" : xylo,
     "innova" : innova,
-    "tempo" : tempo
+    "tempo" : tempo,
+    "wagnor" : wagnor,
+    "swift" : swift,
+    "etios" : etios,
+    "ertiga" : ertiga
   }
   const handleClose = () => setModal(false);
   return (
@@ -96,6 +100,10 @@ function Form() {
                       <option value="xylo" >Xylo</option>
                       <option value="innova" >Innova</option>
                       <option value="tempo" >Tempo</option>
+                      <option value="wagnor">Wagnor</option>
+                      <option value="swift">Swift </option>
+                      <option value="etios">Etios </option>
+                      <option value="ertiga">Ertiga </option>
                       </select> 
                       {
                       formik.touched.carType && formik.errors.carType ? <span className='form-err-msg'>{formik.errors.carType}</span>:null

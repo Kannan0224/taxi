@@ -45,3 +45,7 @@ export{default as successIcon } from './check.png';
 export {default as successTick} from './successTick.png';
 export { default as errorIcon} from './error.png';
 export { default as maintaince} from './maintaince.svg'
+export{default as wagnor} from './wagnor.png';
+export{default as swift} from './swift.png';
+export{default as etios} from './etios.png';
+export{default as ertiga} from './ertiga.png';
